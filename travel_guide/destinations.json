@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "name": "Cox's Bazar",
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "category": "Beach",
+    "famous_for": "wide sandy beach and Bay of Bengal views",
+    "attractions": [
+      "Laboni Beach",
+      "Himchari",
+      "Inani Beach"
+    ],
+    "foods": [
+      "seafood",
+      "shutki dishes"
+    ],
+    "good_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "suggested_days": 3,
+    "distance_from_dhaka_km": "390-430",
+    "transport_options": [
+      "bus",
+      "train via Cox's Bazar"
+    ],
+    "transport_roundtrip_bdt": [
+      1800,
+      4200
+    ],
+    "hotel_per_room_bdt": {
+      "budget": [
+        1200,
+        2500
+      ],
+      "midrange": [
+        3000,
+        6500
+      ]
+    },
+    "food_per_person_day_bdt": [
+      500,
+      1000
+    ],
+    "local_per_person_day_bdt": [
+      250,
+      800
+    ],
+    "note": "Swim only where lifeguards permit. Check weather and beach conditions.",
+    "source": "https://beautifulbangladesh.gov.bd/",
+    "special_access": ""
+  },
+  {
+    "id": 2,
+    "name": "Srimangal",
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "category": "Nature",
+    "famous_for": "tea gardens and green landscapes",
+    "attractions": [
+      "Tea gardens",
+      "Lawachara National Park",
+      "Madhabpur Lake"
+    ],
+    "foods": [
+      "seven-layer tea",
+      "local pitha"
+    ],
+    "good_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "suggested_days": 2,
+    "distance_from_dhaka_km": "180-220",
+    "transport_options": [
+      "train",
+      "bus"
+    ],
+    "transport_roundtrip_bdt": [
+      900,
+      2200
+    ],
+    "hotel_per_room_bdt": {
+      "budget": [
+        900,
+        1800
+      ],
+      "midrange": [
+        2200,
+        4500
+      ]
+    },
+    "food_per_person_day_bdt": [
+      450,
+      850
+    ],
+    "local_per_person_day_bdt": [
+      250,
+      650
+    ],
+    "note": "Check park hours and local guide availability.",
+    "source": "https://beautifulbangladesh.gov.bd/",
+    "special_access": ""
+  },
+  {
+    "id": 3,
+    "name": "Sylhet",
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "category": "Nature",
+    "famous_for": "river scenery, tea gardens and nearby wetlands",
+    "attractions": [
+      "Ratargul",
+      "Jaflong",
+      "Bichanakandi"
+    ],
+    "foods": [
+      "satkara beef",
+      "tea"
+    ],
+    "good_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "suggested_days": 3,
+    "distance_from_dhaka_km": "230-280",
+    "transport_options": [
+      "train",
+      "bus",
+      "air"
+    ],
+    "transport_roundtrip_bdt": [
+      1100,
+      2800
+    ],
+    "hotel_per_room_bdt": {
+      "budget": [
+        1000,
+        2200
+      ],
+      "midrange": [
+        2600,
+        5500
+      ]
+    },
+    "food_per_person_day_bdt": [
+      450,
+      900
+    ],
+    "local_per_person_day_bdt": [
+      350,
+      900
+    ],
+    "note": "Water-based attractions are seasonal; verify safety and access.",
+    "source": "https://beautifulbangladesh.gov.bd/",
+    "special_access": ""
+  },
+  {
+    "id": 4,
+    "name": "Sajek Valley",
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "category": "Hills",
+    "famous_for": "misty hill viewpoints and mountain scenery",
+    "attractions": [
+      "Sajek viewpoint",
+      "Ruilui Para",
+      "Konglak viewpoint"
+    ],
+    "foods": [
+      "bamboo chicken (where offered)",
+      "local hill cuisine"
+    ],
+    "good_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "suggested_days": 3,
+    "distance_from_dhaka_km": "330-420",
+    "transport_options": [
+      "bus to Khagrachhari",
+      "local jeep"
+    ],
+    "transport_roundtrip_bdt": [
+      2200,
+      5000
+    ],
+    "hotel_per_room_bdt": {
+      "budget": [
+        1400,
+        3000
+      ],
+      "midrange": [
+        3200,
+        7200
+      ]
+    },
+    "food_per_person_day_bdt": [
+      550,
+      1100
+    ],
+    "local_per_person_day_bdt": [
+      600,
+      1300
+    ],
+    "note": "Hill access and local transport rules can change; check before departure.",
+    "source": "https://beautifulbangladesh.gov.bd/",
+    "special_access": ""
+  },
+  {
+    "id": 5,
+    "name": "Sundarbans",
+    "division": "Khulna",
+    "district": "Khulna",
+    "category": "Forest",
+    "famous_for": "mangrove forest ecosystem and wildlife",
+    "attractions": [
+      "forest boat route",
+      "Harbaria area",
+      "river channels"
+    ],
+    "foods": [
+      "freshwater fish",
+      "Khulna-region dishes"
+    ],
+    "good_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "suggested_days": 3,
+    "distance_from_dhaka_km": "300-370",
+    "transport_options": [
+      "train or bus to Khulna",
+      "licensed boat tour"
+    ],
+    "transport_roundtrip_bdt": [
+      2400,
+      6000
+    ],
+    "hotel_per_room_bdt": {
+      "budget": [
+        1800,
+        4000
+      ],
+      "midrange": [
+        4000,
+        8500
+      ]
+    },
+    "food_per_person_day_bdt": [
+      600,
+      1200
+    ],
+    "local_per_person_day_bdt": [
+      800,
+      2000
+    ],
+    "note": "Only visit with approved operators and required permits; boat tour fees vary greatly.",
+    "source": "https://beautifulbangladesh.gov.bd/",
+    "special_access": ""
+  }
+]
